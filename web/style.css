@@ -1,0 +1,13 @@
+:root{font-family:system-ui,-apple-system,sans-serif;color:#172638;background:#f2f5f9;line-height:1.5}
+*{box-sizing:border-box}body{margin:0}header{background:#14273e;color:white;padding:38px max(24px,calc((100vw - 1180px)/2))}
+header p{color:#c4d2e6;max-width:800px}h1{font-size:clamp(26px,4vw,42px);line-height:1.15;margin:10px 0}
+.eyebrow{font-size:12px;letter-spacing:2px;text-transform:uppercase;color:#6be7c4}main{max-width:1228px;margin:auto;padding:24px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:16px}.card,section{background:white;border:1px solid #dbe2ec;border-radius:12px;padding:22px;margin-bottom:20px}
+.value{font-size:30px;font-weight:750;margin-top:6px}.muted{color:#57697c;font-size:14px}.toolbar{display:flex;gap:16px;align-items:end;flex-wrap:wrap}label{display:grid;gap:6px;font-size:14px;font-weight:600}
+select{padding:9px 12px;border:1px solid #b5c2d1;border-radius:6px;background:white;min-width:160px;color:#172638}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}th,td{text-align:left;padding:11px 14px;border-bottom:1px solid #e3e9f0}th{background:#f5f8fb}td.num,th.num{text-align:right}
+.table-wrap{overflow-x:auto}.bar{height:10px;background:#12a886;border-radius:4px;min-width:2px}.chart-row{display:grid;grid-template-columns:170px 1fr 110px;gap:12px;align-items:center;margin:13px 0;font-size:14px}
+a{color:#087e68}header a{color:#8fe9d0}.badge{display:inline-block;padding:4px 10px;border-radius:6px;background:#e5f8f1;color:#06654e;font-size:13px}footer{padding:0 24px 28px;max-width:1228px;margin:auto;color:#57697c;font-size:13px}
+details{margin-top:16px}summary{cursor:pointer;font-weight:600}pre{white-space:pre-wrap;background:#14273e;color:#e7f1fa;padding:18px;border-radius:8px;overflow:auto}h2{margin-top:0;font-size:20px}
+#error{color:#9f211b;display:none;background:#ffefec;padding:18px;border-radius:8px}.pipeline{display:flex;gap:10px;flex-wrap:wrap}.pipeline span{background:#e8f1fa;padding:10px 16px;border-radius:7px}
+@media(max-width:600px){main{padding:16px}.chart-row{grid-template-columns:95px 1fr 85px}section{padding:16px}.value{font-size:25px}}

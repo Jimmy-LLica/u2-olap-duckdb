@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Ventas desde todas las dimensiones</title><link rel="stylesheet" href="style.css"><script src="app.js" defer></script></head>
+<body><header><span class="eyebrow">Actividad U2 · OLAP</span><h1>Ventas desde todas las dimensiones</h1><p>Un modelo estrella con operaciones OLAP: slice, dice, cubo, roll-up y funciones de ventana.</p><span>DuckDB · SQL · GitHub Actions</span><p><a href="https://github.com/Jimmy-LLica/u2-olap-duckdb">Repositorio público</a> · <a href="https://github.com/Jimmy-LLica/u2-olap-duckdb/actions">Automatización</a></p></header>
+<main><p id="updated" class="muted">Cargando resultados…</p><div id="error" role="alert"></div>
+<section class="toolbar"><label>Región<select id="region"><option value="">Todas las regiones</option></select></label><label>Categoría<select id="category"><option value="">Todas las categorías</option></select></label><p id="result-count" class="muted" aria-live="polite"></p></section>
+<div class="cards"><div class="card"><span class="muted">Ventas</span><div id="revenue" class="value">—</div></div><div class="card"><span class="muted">Pedidos</span><div id="orders" class="value">—</div></div><div class="card"><span class="muted">Unidades</span><div id="units" class="value">—</div></div><div class="card"><span class="muted">Ticket promedio</span><div id="ticket" class="value">—</div></div></div>
+<section><h2>Ventas por mes</h2><div id="chart"></div></section><section><h2>Detalle por mes, región y categoría</h2><div class="table-wrap" id="detail-table"></div></section>
+<section><h2>Explorar niveles del cubo</h2><p class="muted">Resultados materializados por DuckDB. Este selector es independiente de los filtros superiores.</p>
+<label>Nivel de agregación<select id="level"><option value="0">Mes × región × categoría</option><option value="1">Mes × región</option><option value="2">Mes × categoría</option><option value="3">Mes</option><option value="4">Región × categoría</option><option value="5">Región</option><option value="6">Categoría</option><option value="7">Total general</option></select></label>
+<div class="table-wrap" id="cube-table"></div></section>
+<section><h2>Crecimiento mensual global</h2><p class="muted">LAG compara cada mes con el anterior. El primer mes no tiene variación calculable.</p><div class="table-wrap" id="growth-table"></div></section>
+<section><h2>Ranking de categorías por región</h2><p class="muted">DENSE_RANK ordena por ventas dentro de cada región; vista global sin filtros.</p><div class="table-wrap" id="ranking-table"></div></section>
+<section><h2>Descargar resultados</h2><p><a href="sales.duckdb" download>Base DuckDB</a> · <a href="cube.csv">Cubo CSV</a> · <a href="rollup.csv">Roll-up CSV</a> · <a href="growth.csv">Crecimiento CSV</a> · <a href="ranking.csv">Ranking CSV</a></p></section>
+
+</main><footer>Demostración académica con datos sintéticos. El procesamiento Python se ejecuta en GitHub Actions; GitHub Pages sirve resultados estáticos e interactivos. Sin servicios AWS configurados.</footer></body></html>
