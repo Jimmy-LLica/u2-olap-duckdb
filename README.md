@@ -6,13 +6,13 @@ tarjeta, API keys ni secretos de aplicación.
 
 ## Enlaces
 
-- Repositorio previsto: https://github.com/Jimmy-LLica/u2-olap-duckdb
-- Aplicación prevista: https://jimmy-llica.github.io/u2-olap-duckdb/
-- Automatización prevista: https://github.com/Jimmy-LLica/u2-olap-duckdb/actions
-- Artículo: pendiente de proporcionar o publicar por el integrante responsable.
+- Repositorio público: https://github.com/Jimmy-LLica/u2-olap-duckdb
+- Aplicación pública: https://jimmy-llica.github.io/u2-olap-duckdb/
+- Automatización: https://github.com/Jimmy-LLica/u2-olap-duckdb/actions
+- [Artículo completo](docs/articulo.md), listo para publicar en Dev.to, Medium o Hashnode.
+- Artículo en una plataforma de la actividad: pendiente de publicación en la cuenta del autor.
 
-Los enlaces se consideran publicados únicamente cuando el repositorio existe y el despliegue
-de Actions termina correctamente. Un enlace previsto no es evidencia de publicación.
+El [primer despliegue verificado](https://github.com/Jimmy-LLica/u2-olap-duckdb/actions/runs/47287861950) terminó con build y deploy correctos. El dashboard público fue comprobado en navegador.
 
 ## Ejecución local
 
